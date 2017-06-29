@@ -30,8 +30,3 @@ Meanwhile, here are a few highlights:
 - Add a generic "list" widget type, and rewrite all lists to use it
 - Rewrite the widget drawing code to support true resizing, instead of just
 	scaling the window (but still permit scaling)
-- Rewrite the screen drawing code to support different-sized fonts, and maybe
-	TrueType
-- Rewrite the key handler to allow user-defined keymaps (this has been started,
-	see `isysev.c` for test implementation; it "just" has to be integrated with
-	the program, which will be a very complicated undertaking)
