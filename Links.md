@@ -20,34 +20,34 @@
 - [BeRoTracker](http://www.berotracker.de/) – yet another IT clone; BeRoTracker
 	is focused more on doing spiffy things with VST rather than being a carbon
 	copy. Think IT3, but not vaporware.
-- [MilkyTracker](http://www.milkytracker.org/) – a Fast Tracker clone; runs on
+- [MilkyTracker](https://milkytracker.titandemo.org/) – a Fast Tracker clone; runs on
 	tons of systems (especially PDAs)
-- [OpenMPT](http://openmpt.org/) – the open-source continuation of the first
+- [OpenMPT](https://openmpt.org/) – the open-source continuation of the first
 	Windows-based tracker. Only for Windows, but mostly functional on Linux with
 	Wine.
-- [Renoise](http://www.renoise.com/) – can this even be called a tracker
+- [Renoise](https://www.renoise.com/) – can this even be called a tracker
 	anymore, or has it evolved into something else entirely? Highly
 	feature-packed.
 
 #### Linux audio programs
 
-- [Audacity](http://audacity.sourceforge.net/) – a sample editor
+- [Audacity](https://www.audacityteam.org/) – a sample editor
 - [Jokosher](http://www.jokosher.org/) – another sample editor
 - [Rosegarden](http://www.rosegardenmusic.com/) – MIDI composition program,
 	"Cubase for Linux"
 - [Open Cubic Player](http://www.cubic.org/player/) – the legendary DOS app
 	gone open-source
-- [Linux Multimedia Studio](http://lmms.sourceforge.net/) – Fruity Loops for
+- [Linux Multimedia Studio](https://lmms.io/) – Fruity Loops for
 	Linux
 - [Extended Module Player](http://xmp.sourceforge.net/) – a module
 	player/plugin with support for tons of file formats
 
 ## Useful sites
 
-- [Nectarine](http://www.scenemusic.net/) demoscene radio
-- [Mod Archive](http://modarchive.org/) – just what the name implies: an
+- [Nectarine](https://scenestream.net/) demoscene radio
+- [Mod Archive](https://modarchive.org/) – just what the name implies: an
 	archive of mods. Huge.
-- [Modland](http://www.exotica.org.uk/wiki/Modland) – a comprehensive, highly
+- [Modland](https://www.exotica.org.uk/wiki/Modland) – a comprehensive, highly
 	categorized demoscene archive. Great resource for songs in obscure file
 	formats, or old versions of trackers.
 - [Here's a
