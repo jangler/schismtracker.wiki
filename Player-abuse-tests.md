@@ -862,6 +862,6 @@ stable version).
 
 ## External links
 
-- [Download](http://jangler.info/dl/player-abuse-tests.zip)
+- [Download](files/player-abuse-tests.zip)
 - [tracker_notes.txt from xmp](http://xmp.git.sourceforge.net/git/gitweb.cgi?p=xmp/xmp;a=blob;f=docs/tracker_notes.txt)
 	- lots of notes comparing playback of different trackers
