@@ -9,7 +9,6 @@ Meanwhile, here are a few highlights:
 	issues](https://github.com/schismtracker/schismtracker/issues) for the
 	outstanding items**
 - Fix keyjazz on the instrument list so it plays chords properly
-- Fix the system clipboard integration, as it is rather screwy
 - Fix undo on the pattern editor
 - Fix adlib "folding" (see
 	[here](http://rigelseven.com/dl/schism-files/sc/12752468805652909.png)
