@@ -38,8 +38,8 @@ Those interested in development can also point a web browser at [the
 repository](https://github.com/schismtracker/schismtracker) to browse the
 source tree, change logs, etc.
 
-You might also want to peruse [the build notes for various
-platforms](https://github.com/schismtracker/schismtracker/blob/master/docs),
+You may also want to peruse [the build notes for various
+platforms](https://github.com/schismtracker/schismtracker/blob/master/docs).
 
 ## Requirements
 
