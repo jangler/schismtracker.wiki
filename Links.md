@@ -51,5 +51,5 @@
 	categorized demoscene archive. Great resource for songs in obscure file
 	formats, or old versions of trackers.
 - [Here's a
-	tutorial](http://dexperix.net/articles/track-music/schism-intro+blp+en.html)
+	tutorial](https://dexp.in/articles/schism-intro/)
 	on using Schism Tracker (or Impulse Tracker, for that matter)
