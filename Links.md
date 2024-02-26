@@ -13,7 +13,7 @@
 
 #### Other trackers
 
-- [Impulse Tracker](http://www.users.on.net/~jtlim/ImpulseTracker/) – the
+- [Impulse Tracker](https://web.archive.org/web/20230717162958/http://www.users.on.net/~jtlim/ImpulseTracker) – the
 	official site for the one and only true IT
 - [ChibiTracker](http://chibitracker.berlios.de/) – another tracker that copies
 	many of Impulse Tracker's elements (abandoned)
