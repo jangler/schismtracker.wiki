@@ -34,5 +34,5 @@ long-needed void.
 
 ## External links
 
-- [Official website](http://www.users.on.net/~jtlim/ImpulseTracker/)
+- [Official website](https://lim.com.au/ImpulseTracker/)
 - [Running Impulse Tracker on Windows XP](http://www.fq-music.net/vdmsound.htm)
