@@ -812,10 +812,10 @@ F1 should be equivalent to a "normal" F04).
 
 Impulse Tracker generally initializes effect parameters, effect working memory and similar stuff once per row, before the effects actually run. When using (tone) portamento commands simulatenously in the effect column and volume column, this can lead to the surprising results observed in this test, and in order to emulate them correctly, it is crucial to implement the effect memory initialization in the exact same order as Impulse Tracker does:
 
-# Evaluate effect column Gxx parameter
-# Evaluate volume column gx parameter
-# Evaluate volume column ex / fx parameter
-# Evaluate effect column Exx / Fxx parameter
+1. Evaluate effect column Gxx parameter
+2. Evaluate volume column gx parameter
+3. Evaluate volume column ex / fx parameter
+4. Evaluate effect column Exx / Fxx parameter
 
 Then run the effects with these evaluated parameters, and don't evaluate them again.
 
