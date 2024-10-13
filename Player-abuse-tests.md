@@ -858,6 +858,7 @@ stable version).
 	playing; added more stuff to #3 and #4; replaced #13 again.
 - 20160513: Modified #15 to also check that retrig effect is correctly ignored
 	if sample playback has ended.
+- 20241013: Files were resaved in Impulse Tracker 2.14, so that trackers that support emulation of old Schism Tracker quirks don't play the files like Schism Tracker 0.50 would.
 
 ## External links
 
