@@ -786,7 +786,7 @@ a rapid left/right pan shift, and finally an arpeggio effect.
 
 <table><tr>
   <td><b>25.</b></td>
-  <td><del>schism</del></td>
+  <td>schism</td>
   <td>openmpt</td>
   <td>xmplay</td>
   <td>dumb</td>
@@ -823,7 +823,7 @@ Then run the effects with these evaluated parameters, and don't evaluate them ag
 
 For reference, the above results were tested with:
 
-- Schism Tracker 20160513
+- Schism Tracker 20241013
 - OpenMPT 1.32.00.27
 - XMPlay 3.8.2.3
 - DUMB 0.9.3
