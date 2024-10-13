@@ -787,7 +787,7 @@ a rapid left/right pan shift, and finally an arpeggio effect.
 <table><tr>
   <td><b>25.</b></td>
   <td><del>schism</del></td>
-  <td><del>openmpt</del></td>
+  <td>openmpt</td>
   <td>xmplay</td>
   <td>dumb</td>
   <td><del>libmodplug</del></td>
@@ -810,22 +810,21 @@ If the first and third segment are identical, then either Fx and Gxx aren't
 sharing their values, or the Fx values aren't being multiplied (volume column
 F1 should be equivalent to a "normal" F04).
 
-If the first and fourth are identical, then the volume column is most likely
-being processed prior to the effect column. Apparently, Impulse Tracker handles
-the volume column effects last; note how the G04 needs to be placed on the next
-row after the F1 in the second segment in order to mirror the behavior of the
-first.
+Impulse Tracker generally initializes effect parameters, effect working memory and similar stuff once per row, before the effects actually run. When using (tone) portamento commands simulatenously in the effect column and volume column, this can lead to the surprising results observed in this test, and in order to emulate them correctly, it is crucial to implement the effect memory initialization in the exact same order as Impulse Tracker does:
 
-Additionally, Impulse Tracker handles shared effect memory in a very strange
-way – see [issue #3](https://github.com/schismtracker/schismtracker/issues/3)
-for details.
+# Evaluate effect column Gxx parameter
+# Evaluate volume column gx parameter
+# Evaluate volume column ex / fx parameter
+# Evaluate effect column Exx / Fxx parameter
+
+Then run the effects with these evaluated parameters, and don't evaluate them again.
 
 ## Application versions tested
 
 For reference, the above results were tested with:
 
 - Schism Tracker 20160513
-- OpenMPT 1.26.02.00
+- OpenMPT 1.32.00.27
 - XMPlay 3.8.2.3
 - DUMB 0.9.3
 - libmodplug 0.8.7 (Linux GStreamer plugin)
