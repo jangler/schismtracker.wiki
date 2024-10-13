@@ -863,5 +863,6 @@ stable version).
 ## External links
 
 - [Download](files/player-abuse-tests.zip)
+- [More test cases](https://wiki.openmpt.org/Development:_Test_Cases/IT) from the OpenMPT test case library
 - [tracker_notes.txt from xmp](http://xmp.git.sourceforge.net/git/gitweb.cgi?p=xmp/xmp;a=blob;f=docs/tracker_notes.txt)
 	- lots of notes comparing playback of different trackers
