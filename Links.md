@@ -2,7 +2,7 @@
 
 #### Schism add-ons and nifty stuff
 
-- [Impulse/Schism Tracker](http://www.electrickeet.com/line-itfont.html) fonts
+- [Impulse/Schism Tracker](https://electrickeet.com/fonts/) fonts
 	– Put these in [~/.schism/fonts](Configuration), then open the menu ‣
 	Settings ‣ Font Editor (or Shift-F12), and load 'em up. Neat!
 - For *even more* fonts (along with a couple of the ones also on the above
