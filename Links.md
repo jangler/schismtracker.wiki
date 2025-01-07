@@ -7,7 +7,7 @@
 	Settings ‣ Font Editor (or Shift-F12), and load 'em up. Neat!
 - For *even more* fonts (along with a couple of the ones also on the above
 	page), get the Impulse Tracker Font Customizer from [the IT download
-	page](http://www.users.on.net/~jtlim/ImpulseTracker/download.html), and
+	page](https://web.archive.org/web/20230717163002/http://www.users.on.net/~jtlim/ImpulseTracker/download.html), and
 	browse through `ITFONTS.ZIP` from within there. (Yes, it is a zip inside a
 	zip.)
 
