@@ -10,6 +10,7 @@
 	page](https://web.archive.org/web/20230717163002/http://www.users.on.net/~jtlim/ImpulseTracker/download.html), and
 	browse through `ITFONTS.ZIP` from within there. (Yes, it is a zip inside a
 	zip.)
+- [Toshiba Satellite font](https://github.com/lmnoop/ToshiSat.itf) converted from VileR's [The Ultimate Oldschool PC Font Pack](https://int10h.org/oldschool-pc-fonts/)
 
 #### Other trackers
 
